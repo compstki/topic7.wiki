@@ -1,11 +1,12 @@
 ## about scope, local and global variables  
 
 ### variables: a reminder  
+**declaration**  
 `int score;`  is a variable _declaration_, a statement which sets up a variable by defining a _name_ and identifying the _type_.  
-
+**assignment**  
 `score = 0;`  is a variable _assignment_ where a value is stored in the named variable.  
 
-Usually a variable must have been declared **before** using it in an assignment, otherwise an error (syntax error) will be reported by the compiler.
+> Usually a variable must have been declared **before** using it in an assignment, otherwise an error (syntax error) will be reported by the compiler.
 
 ### scope and blocks  
 
@@ -62,3 +63,52 @@ An example of a _problem_ with global variables: if the global variable is updat
         System.out.println("Total " + total);  // total in scope  
       }  
     }  
+A java class can have variables declared inside the class but outside any method.  
+The scope of an instance variable is the whole class, all methods within the class. It is not in scope for other classes.
+
+### Scope scenarios  
+
+> variables with the same name  
+
+    public class SCOPEDEMO {  
+      int score = 5000;                           // instance variable
+
+      public void methodB() {  
+        int score = 200;                          // local variable
+        int bonus = 50;  
+        score = score + bonus;                    // local score variable in scope
+        System.out.println("Score B " + score);   // local score "over-rides" instance
+      }  
+
+      public void methodC() {  
+        int bonus = 30;                           // local variable
+        score = score + bonus;                    // score not local variable
+        System.out.println("Score C " + score);   // instance variable score in scope
+      }  
+    }  
+
+A _local_ variable with the **same** identifier can be used in **different** methods without interference since their scope is limited to relevant methods.  
+An _instance_ variable can be accessed (in scope) in any method.  
+> Where a local variable has the same name as an instance variable then the local variables takes precedence (importance) over the instance variable.  
+
+**loop control variables**  
+
+    for (int i=0; i<10; i++) {  
+      System.out.println(Counting up.. : " + i);  
+    }   
+    for (int i=9; i>0; i--) {  
+      System.out.println(Counting down.. : " + i);  
+    }  
+
+`i` can be used in **both** loops, the first _i_ is in scope for the _first_ loop only, a new second `i` is declared and in scope for the second loop.  
+
+**nested loops**  
+
+    for (int i=0; i<10; i++) {  
+      for (int j=9; j>0; j--) {  
+        System.out.println(Counting up.. : " + i);  
+        System.out.println(Counting down.. : " + j);
+      }  
+    }  
+
+A new local variable "j" is required within the second loop since "i" is still in scope as the loops are nested.
