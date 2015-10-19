@@ -37,29 +37,29 @@ _sample code_
 Four methods (a type of sub-program) are defined. A method does not execute until it is called from another part of the program for example another sub-program.  
 In this example methodA is acting a "main" program which calls the other sub-programs.
 The output would be:
-Hello from A  
-Hello from C
-Hello from B
-Hello from A again
-Hello from C
+* Hello from A  
+* Hello from C  
+* Hello from B  
+* Hello from A again  
+* Hello from C  
 
 ### Calling methods in Object Oriented programs  
 
+![two classes](https://github.com/compstki/images/blob/master/BlueJ___topic7_-_OOP_method_call.png)
 
-
-    public class SUBPROGRAMS    {                     // class with calling method
+    public class SUBPROGRAMS    {                     // class with calling method  
     
         public void methodD() {                       // method D - definition  
           SAMPLECLASS myClass;  
-          myClass = new SAMPLECLASS();                // myClass is an object of class SAMPLECLASS
-          myClass.sampleMethod();                     // call to method in other object
+          myClass = new SAMPLECLASS();                // myClass is an object of class SAMPLECLASS  
+          myClass.sampleMethod();                     // call "sampleMethod" method in "myClass" object  
         }      
     }
 
-    public class SAMPLECLASS  {
-      public void sampleMethod()  {
-        System.out.println("Hello from D");
-      }
-    }
+    public class SAMPLECLASS  {  
+      public void sampleMethod()  {  
+        System.out.println("Hello from D");  
+      }  
+    }  
 
-methodD
+`methodD` creates an object of class `SAMPLECLASS` and names it `myClass`. `myClass` will contain the method `sampleMethod`. To call the method requires the object instance name `myClass` and also the method name: `sampleMethod`.
