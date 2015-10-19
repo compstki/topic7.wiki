@@ -47,7 +47,7 @@ The output would be:
 
 ![two classes](https://github.com/compstki/images/blob/master/BlueJ___topic7_-_OOP_method_call.png)
 
-    public class SUBPROGRAMS    {         // class with calling method  
+    public class SUBPROGRAMS  {           // class with calling method  
     
         public void methodD() {           // method D - definition  
           SAMPLECLASS myClass;  
@@ -57,9 +57,9 @@ The output would be:
     }
 
     public class SAMPLECLASS  {  
-      public void sampleMethod()  {  
-        System.out.println("Hello from D");  
-      }  
+        public void sampleMethod()  {  
+          System.out.println("Hello from D");  
+        }  
     }  
 
 `methodD` creates an object of class `SAMPLECLASS` and names it `myClass`. `myClass` will contain the method `sampleMethod`. To call the method requires the object instance name `myClass` and also the method name: `sampleMethod`.
