@@ -47,12 +47,12 @@ The output would be:
 
 ![two classes](https://github.com/compstki/images/blob/master/BlueJ___topic7_-_OOP_method_call.png)
 
-    public class SUBPROGRAMS    {                     // class with calling method  
+    public class SUBPROGRAMS    {             // class with calling method  
     
-        public void methodD() {                       // method D - definition  
+        public void methodD() {               // method D - definition  
           SAMPLECLASS myClass;  
-          myClass = new SAMPLECLASS();                // myClass is an object of class SAMPLECLASS  
-          myClass.sampleMethod();                     // call "sampleMethod" method in "myClass" object  
+          myClass = new SAMPLECLASS();        // myClass is an object of class SAMPLECLASS  
+          myClass.sampleMethod();             // call "sampleMethod" method in "myClass" object  
         }      
     }
 
