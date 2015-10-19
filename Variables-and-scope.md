@@ -2,15 +2,39 @@
 
 ### variables: a reminder  
 `int score;`  is a variable _declaration_, a statement which sets up a variable by defining a _name_ and identifying the _type_.  
-`score = 0;`  is a variable _assignment_ where a value is stored in the named variable, usually the variable must have been declared **before** using it in an assignment, otherwise an error (syntax error) will be reported by the compiler.
+
+`score = 0;`  is a variable _assignment_ where a value is stored in the named variable.  
+
+Usually a variable must have been declared **before** using it in an assignment, otherwise an error (syntax error) will be reported by the compiler.
 
 ### scope and blocks  
 
-A block is a section of code with an explicit start and finish.  
+**Block**  
+Before understanding scope first about program blocks. A block is a section of code with an explicit start and finish.  
 
     public void processData() {
-      // sample method
+      // sample method block in a java program
     }
-Blocks are useful; they create a unit of code which handles a clearly defined action and this may be small or large scale. Blocks can contain variables; _scope_ describes how variables can be used when there are several blocks in the program. Scope is a kind of rule that defines where a variable can be used after it is declared. Local variables and global variables are important examples of scope rules.  
+Blocks are useful; they create a unit of code which handles a clearly defined action, (this may be small or large scale).  
+Most programs, certainly real-world software, are made up of many blocks. This is called modular programming. A block might be a loop or if block or perhaps a function, a procedure, a method or a "main program". Blocks can be nested, linked or simply grouped in a file. 
 
-![project classes](https://github.com/compstki/images/blob/master/BlueJ___topic7.png)
+**Scope**  
+Scope is a property of a variable.  
+Scope is a kind of rule that sets the limits to where a variable can be used after it is declared.  
+Local variables and global variables are important examples of how the scope property affects where a variable can be used in a program.  
+
+Local variable  
+Perhaps the most simple to understand.  
+    public void processScore() {
+      int score;
+      score = 0;
+      System.out.println("result is " + score);
+    }
+    public void processName() {
+      String name;
+      name = "George Boole";
+      System.out.println("Name is " + name);
+    }
+score is a local variable inside processScore method.  
+score was declared in the method an so is in scope within the method, it can be accessed to assign a value or evaluate an expression.  
+similarly name is a local variable within the processName method. score is NOT in scope for processName, name is not in scope for processScore
