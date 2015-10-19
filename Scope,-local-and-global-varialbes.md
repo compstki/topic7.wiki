@@ -1,4 +1,4 @@
-## about variables and scope  
+## about scope, local and global variables  
 
 ### variables: a reminder  
 `int score;`  is a variable _declaration_, a statement which sets up a variable by defining a _name_ and identifying the _type_.  
@@ -42,11 +42,23 @@ Perhaps the most simple to understand.
 similarly `name` is a _local_ variable within the processName method. `score` is **not** in scope for processName, name is **not** in scope for processScore. A variable which is not in scope **cannot** be accessed in the block.  
 
 ### Global variable  
-Note There is no global variable in java.  
-Simply the scope of a global variable is the entire program, all and every block. There is no block where the variable cannot be accessed.  
-In fact this not a good thing. Using global variables is considered to be bad programming.  
-An example of a problem with global variables: if the global variable is updated in several different blocks then the value may be unpredictable. This would be a problem in a large scale program where different teams were working on different program modules (sub-programs). It would be very easy for one team to update the value of a global variable which would cause problems for another team who also used the global variable.  
+> Note: There is no global variable in java.  
+
+Simply: the scope of a global variable is the entire program, each and every block. There is no block where the variable cannot be accessed.  
+In fact this **not** a good thing. Using global variables is considered to be bad programming.  
+
+An example of a _problem_ with global variables: if the global variable is updated in several different blocks then the value may be unpredictable. This would be a problem in a large scale program where different teams were working on different program modules (sub-programs). It would be very easy for one team to update the value of a global variable which would cause problems for another team who also used the global variable.  
 
 
 ### Class (instance) variables in java  
 
+    public class demo  
+    {  
+      int total = 0;                           // instance variable  
+
+      public void methodA() {  
+        int score = 100;                       // local variable  
+        System.out.println("Score " + score);  // score in scope  
+        System.out.println("Total " + total);  // total in scope  
+      }  
+    }  
