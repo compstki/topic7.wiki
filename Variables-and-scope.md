@@ -12,3 +12,5 @@ A block is a section of code with an explicit start and finish.
       // sample method
     }
 Blocks are useful; they create a unit of code which handles a clearly defined action and this may be small or large scale. Blocks can contain variables; _scope_ describes how variables can be used when there are several blocks in the program. Scope is a kind of rule that defines where a variable can be used after it is declared. Local variables and global variables are important examples of scope rules.  
+
+![project classes](https://github.com/compstki/images/blob/master/BlueJ___topic7.png)
