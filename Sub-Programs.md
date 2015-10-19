@@ -1,14 +1,19 @@
-about sub-programs
+##about sub-programs
 
-Most programs are created by combining several blocks or modules.  
+Most programs are created by combining several blocks or modules.    
 A sub-program is a section of code that is designed to handle one clearly defined sub-task as part of the overall program.  
-The technique of making a program out of sub-programs is called modular design. Sometimes the term module is used instead of sub-program.  
-Examples of sub-program code are
-procedure
-function
-classes and class methods are examples of sub-programs from object oriented languages like java
+> The technique of making a program out of sub-programs is called modular design. Sometimes the term module is used instead of sub-program.  
+> Sometimes there is a "main" program or special sub-program used to organise all other sub-programs.
 
-A sub-program will have a name or identifier. Usually a sub-program must be defined. After a sub-program is defined it can be called (into action).  
+Examples of sub-program types are  
+* procedures  
+* functions  
+
+> classes and class methods are examples of sub-programs from object oriented languages like java  
+
+A sub-program will have a **name** or identifier. Usually a sub-program must be _defined_. After a sub-program is defined it can be _called_ (into action).  
+
+_sample code_  
 
     public class SUBPROGRAMS    {  
     
@@ -26,12 +31,6 @@ A sub-program will have a name or identifier. Usually a sub-program must be defi
 
         public void methodC() {                       // method C - definition  
           System.out.println("Hello from C");  
-        }  
-    
-        public void methodD() {                       // method D - definition  
-          SAMPLECLASS myClass;  
-          myClass = new SAMPLECLASS();  
-          myClass.sampleMethod();  
         }      
     }  
 
@@ -44,3 +43,23 @@ Hello from B
 Hello from A again
 Hello from C
 
+### Calling methods in Object Oriented programs  
+
+
+
+    public class SUBPROGRAMS    {                     // class with calling method
+    
+        public void methodD() {                       // method D - definition  
+          SAMPLECLASS myClass;  
+          myClass = new SAMPLECLASS();                // myClass is an object of class SAMPLECLASS
+          myClass.sampleMethod();                     // call to method in other object
+        }      
+    }
+
+    public class SAMPLECLASS  {
+      public void sampleMethod()  {
+        System.out.println("Hello from D");
+      }
+    }
+
+methodD
