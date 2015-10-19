@@ -44,7 +44,7 @@ The output would be:
 * Hello from C  
 
 **void**  
-The `void` keyword in a java method means it is a procedure, there is no result produced by the instructions in the method.
+The `void` keyword in a java method means it is a _procedure_, there is no result produced by the instructions in the method.
 
 ### Calling methods in Object Oriented programs  
 
