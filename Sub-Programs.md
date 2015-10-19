@@ -8,4 +8,39 @@ procedure
 function
 classes and class methods are examples of sub-programs from object oriented languages like java
 
-A sub-program will have a name or identifier. Usually a sub-program must be defined. After a sub-program is defined it can be called (into action).
+A sub-program will have a name or identifier. Usually a sub-program must be defined. After a sub-program is defined it can be called (into action).  
+
+    public class SUBPROGRAMS    {  
+    
+        public void methodA() {                       // method A - definition  
+          System.out.println("Hello from A");  
+          methodB();                                  // method B - call  
+          System.out.println("Hello from A again");  
+          methodC();                                  // method C - call  
+        }  
+
+        public void methodB() {                       // method B - definition  
+          methodC();                                  // method C - call  
+          System.out.println("Hello from B");  
+        }  
+
+        public void methodC() {                       // method C - definition  
+          System.out.println("Hello from C");  
+        }  
+    
+        public void methodD() {                       // method D - definition  
+          SAMPLECLASS myClass;  
+          myClass = new SAMPLECLASS();  
+          myClass.sampleMethod();  
+        }      
+    }  
+
+Four methods (a type of sub-program) are defined. A method does not execute until it is called from another part of the program for example another sub-program.  
+In this example methodA is acting a "main" program which calls the other sub-programs.
+The output would be:
+Hello from A  
+Hello from C
+Hello from B
+Hello from A again
+Hello from C
+
