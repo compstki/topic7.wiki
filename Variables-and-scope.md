@@ -39,4 +39,14 @@ Perhaps the most simple to understand.
 
 `score` is a _local_ variable inside processScore method.  
 `score` was _declared_ in the method an so is _in scope_ within the method, it can be accessed to assign a value or evaluate an expression.  
-similarly `name` is a _local_ variable within the processName method. `score` is **not** in scope for processName, name is **not** in scope for processScore. A variable which is not in scope **cannot** be accessed in the block.
+similarly `name` is a _local_ variable within the processName method. `score` is **not** in scope for processName, name is **not** in scope for processScore. A variable which is not in scope **cannot** be accessed in the block.  
+
+### Global variable  
+Note There is no global variable in java.  
+Simply the scope of a global variable is the entire program, all and every block. There is no block where the variable cannot be accessed.  
+In fact this not a good thing. Using global variables is considered to be bad programming.  
+An example of a problem with global variables: if the global variable is updated in several different blocks then the value may be unpredictable. This would be a problem in a large scale program where different teams were working on different program modules (sub-programs). It would be very easy for one team to update the value of a global variable which would cause problems for another team who also used the global variable.  
+
+
+### Class (instance) variables in java  
+
