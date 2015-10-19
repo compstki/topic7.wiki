@@ -2,12 +2,12 @@
 
 Most programs are created by combining several blocks or modules.    
 A sub-program is a section of code that is designed to handle one clearly defined sub-task as part of the overall program.  
-> The technique of making a program out of sub-programs is called modular design. Sometimes the term module is used instead of sub-program.  
-> Sometimes there is a "main" program or special sub-program used to organise all other sub-programs.
+> The technique of making a program out of sub-programs is called **modular design**. Sometimes the term module is used instead of sub-program.  
+> Sometimes there is a "_main_" program or special sub-program used to organise all other sub-programs.
 
 Examples of sub-program types are  
-* procedures  
-* functions  
+* procedures: carry out actions to complete a subtask  
+* functions: carry out actions to produce and return a result value   
 
 > classes and class methods are examples of sub-programs from object oriented languages like java  
 
@@ -42,6 +42,9 @@ The output would be:
 * Hello from B  
 * Hello from A again  
 * Hello from C  
+
+**void**  
+The `void` keyword in a java method means it is a procedure, there is no result produced by the instructions in the method.
 
 ### Calling methods in Object Oriented programs  
 
