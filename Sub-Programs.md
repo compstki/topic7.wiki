@@ -49,10 +49,10 @@ The output would be:
 
     public class SUBPROGRAMS    {             // class with calling method  
     
-        public void methodD() {               // method D - definition  
+        public void methodD() {           // method D - definition  
           SAMPLECLASS myClass;  
-          myClass = new SAMPLECLASS();        // myClass is an object of class SAMPLECLASS  
-          myClass.sampleMethod();             // call "sampleMethod" method in "myClass" object  
+          myClass = new SAMPLECLASS();    // myClass is an object of class SAMPLECLASS  
+          myClass.sampleMethod();         // call "sampleMethod" method in "myClass" object  
         }      
     }
 
