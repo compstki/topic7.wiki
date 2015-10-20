@@ -17,6 +17,8 @@ A _user-defined_ function is custom made by a programmer, eg if there is no suit
 There are many pre-defined functions. They are pre-designed, pre-compiled and pre-tested. A programmer just has to use them, they are like a toolbox of gadgets that process data for you.  
 You can get an idea of how many there are by visiting the [official reference page](https://docs.oracle.com/javase/8/docs/api/index.html) for java libraries.
 
+> Here are some examples for numbers and text.  
+
 **pre-defined functions for numbers**  
 
     public void preDefFunctionsA() {    
@@ -28,8 +30,8 @@ You can get an idea of how many there are by visiting the [official reference pa
         System.out.println(nextValue);    
     }
 
-(int) is used in java to cast (force convert) to an integer, has the effect of rounding down
-Math.abs produces the absolute value of a number, forces to positive, uses Math library
+* (int) is used in java to cast (force convert) to an integer, has the effect of rounding down.  
+* Math.abs produces the absolute value of a number, forces to positive, uses Math library.  
 
 **pre-defined functions for text**  
 
@@ -44,10 +46,21 @@ Math.abs produces the absolute value of a number, forces to positive, uses Math 
         System.out.println(lastValue);
     }
 
-`substring` is used to create a section of text from a string
-`length` returns the number of characters in a string, `"".length()` returns 0
+* `substring` is used to create a section of text from a string  
+** myString.substring(start, end); will return characters beginning at position start and finish at one position _before_ end.
+* `length` returns the number of characters in a string, `"".length()` returns 0  
 
 ## User-defined functions
+
+If there are no suitable pre-defined functions, a programmer can make their own.  
+A function must be defined before it can be used.  
+The definitions has:  
+* a function name  
+* a type  
+* some code to handle the data and produce a result  
+* a return to "send back" the result.  
+
+Functions can be made for any purpose, input validation is often a useful task for functions in higher courses.  
 
     public int getValidInteger() {
         int userInput = Integer.parseInt(JOptionPane.showInputDialog("Enter number"));
