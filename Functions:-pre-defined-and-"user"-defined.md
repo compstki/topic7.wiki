@@ -25,9 +25,9 @@ You can get an idea of how many there are by visiting the [official reference pa
         float myValue = -3.7f;                // declare and store a value    
         int newValue = (int) myValue;         // "cast" to an integer
         int nextValue = Math.abs(newValue);   // return absolute value
-        System.out.println(myValue);    
-        System.out.println(newValue);    
-        System.out.println(nextValue);    
+        System.out.println(myValue);          // shows:  -3.7
+        System.out.println(newValue);         // shows: -3
+        System.out.println(nextValue);        // shows: 3
     }
 
 * (int) is used in java to cast (force convert) to an integer, has the effect of rounding down.  
@@ -40,10 +40,10 @@ You can get an idea of how many there are by visiting the [official reference pa
         String newValue = myValue.substring(0,4);
         String nextValue = myValue.substring(myValue.length()-3,myValue.length());
         String lastValue = myValue.substring(3,4);
-        System.out.println(myValue);
-        System.out.println(newValue);
-        System.out.println(nextValue);
-        System.out.println(lastValue);
+        System.out.println(myValue);      // shows: hippopotamus
+        System.out.println(newValue);     // shows: hipp          (first 4, 0-3)
+        System.out.println(nextValue);    // shows:          mus  (last 3, 9-11)
+        System.out.println(lastValue);    // shoes:    p          (third only)
     }
 
 * `substring` is used to create a section of text from a string  
@@ -62,16 +62,27 @@ The definitions has:
 
 Functions can be made for any purpose, input validation is often a useful task for functions in higher courses.  
 
-    public int getValidInteger() {
+    public int getValidInteger() {           // function definition includes the type: int
         int userInput = Integer.parseInt(JOptionPane.showInputDialog("Enter number"));
         while ((userInput < 1) || (userInput > 10)) {
-            System.out.println("Input muxt be between 1 and 10");
+            System.out.println("Input must be between 1 and 10");
             userInput = Integer.parseInt(JOptionPane.showInputDialog("Enter number"));
         }
         return userInput;
     }
-    
-        public String getValidName() {
+
+    public void enterScore() {
+        int score = getValidInteger();     // function call
+        System.out.println("Score is : " + score);
+    }
+
+`getValidInteger` is an _integer_ function since it returns the local variable `userInput` which is an _integer_.  
+The result value returned from the function is assigned to `score` which is also an _integer_, types must match.  
+
+> The `int` keyword replaces the `void` keyword; this is a _function_ method rather than a _procedure_ method.  
+
+
+    public String getValidName() {           // function definition
         String userInput = JOptionPane.showInputDialog("Enter name");
         while ((userInput.length() < 1) || (userInput.length() > 10)) {
             System.out.println("Length must be between 1 and 10");
@@ -80,8 +91,21 @@ Functions can be made for any purpose, input validation is often a useful task f
         return userInput;
     }
 
+    public void enterCustomer() {
+        String customer = getValidName();     // function call
+        System.out.println("Customer is : " + customer);
+    }
+
+`getValidName` is a _String_ function since it returns the local variable `userInput` which is a _String_.  
+The result value returned from the function is assigned to `customer` which is also a _String_, types must match.  
+
 
 ## Using parameters with functions
+
+In the getValidInteger function above, the range limit values are fixed. If a different number with other limits is needed than another version of the function would be needed, this makes the program longer.  
+Functions can be made more flexible by using parameters, data sent to the function when it is called.  
+
+
 
     public void enterHealthData() {
         int age = getValidRange("age", 17, 130);
