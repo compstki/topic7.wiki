@@ -30,8 +30,8 @@ You can get an idea of how many there are by visiting the [official reference pa
         System.out.println(nextValue);        // shows: 3
     }
 
-* (int) is used in java to cast (force convert) to an integer, has the effect of rounding down.  
-* Math.abs produces the absolute value of a number, forces to positive, uses Math library.  
+* `(int)` is used in java to _cast_ (force convert) to an integer, has the effect of rounding down.  
+* `Math.abs` produces the _absolute_ value of a number, forces to positive, part of the `Math` library.  
 
 **pre-defined functions for text**  
 
@@ -47,20 +47,20 @@ You can get an idea of how many there are by visiting the [official reference pa
     }
 
 * `substring` is used to create a section of text from a string  
-** myString.substring(start, end); will return characters beginning at position start and finish at one position _before_ end.
-* `length` returns the number of characters in a string, `"".length()` returns 0  
+* `myString.substring(start, end);` will return characters beginning at position `start` and finish at one position _before_ `end`.
+* `length` returns the number of characters in a string, `"".length()` returns 0.  
 
 ## User-defined functions
 
 If there are no suitable pre-defined functions, a programmer can make their own.  
-A function must be defined before it can be used.  
+A function must be _defined_ before it can be used.  
 The definitions has:  
-* a function name  
-* a type  
+* a function _name_ or identifier  
+* a _type_  
 * some code to handle the data and produce a result  
-* a return to "send back" the result.  
+* a `return` to "send back" the _result_.  
 
-Functions can be made for any purpose, input validation is often a useful task for functions in higher courses.  
+Functions can be made for any purpose, _input validation_ is often a useful task for functions in higher courses.  
 
     public int getValidInteger() {           // function definition includes the type: int
         int userInput = Integer.parseInt(JOptionPane.showInputDialog("Enter number"));
@@ -102,26 +102,36 @@ The result value returned from the function is assigned to `customer` which is a
 
 ## Using parameters with functions
 
-In the getValidInteger function above, the range limit values are fixed. If a different number with other limits is needed than another version of the function would be needed, this makes the program longer.  
-Functions can be made more flexible by using parameters, data sent to the function when it is called.  
+In the `getValidInteger` function above, the range limit values are _fixed_. If a different number with other limits is needed than _another version_ of the function would be needed, this makes the program longer.  
+Functions can be made more flexible by using _parameters_, data sent to the function when it is called.  
 
-
+Example of a function using parameters: A sports club member must enter their age, height and weight with different ranges for valid values. A single validation function getValidRange can handle all three values by using parameters. When the function is called some values are transferred: a description of the data, the minimum limit and the maximum limit. This allows the function to adjust its operation to show the appropriate user prompts and check the relevant limits.
 
     public void enterHealthData() {
-        int age = getValidRange("age", 17, 130);
-        int heightCM = getValidRange("Height", 140, 200);
-        int weightKG = getValidRange("Weight", 40, 170);
+        int age = getValidRange("age", 17, 130);                    // first call
+        int heightCM = getValidRange("height", 140, 200);           // second call
+        int weightKG = getValidRange("weight", 40, 170);            // third call
         float BMI = (float) (weightKG * 10000) /(heightCM * heightCM);
         System.out.println("Age: " + age + "BMI: " + BMI);
     }
     
-    public int getValidRange(String data, int lower, int upper) {
-        int userInput = Integer.parseInt(JOptionPane.showInputDialog("Enter " + data));
+    public int getValidRange(String healthData, int lower, int upper) {
+        int userInput = Integer.parseInt(JOptionPane.showInputDialog("Enter " + healthData));
         while ((userInput < lower) || (userInput > upper)) {
             System.out.println("Input must be between " + lower + " and " + upper);
-            userInput = Integer.parseInt(JOptionPane.showInputDialog("Enter " + data));
+            userInput = Integer.parseInt(JOptionPane.showInputDialog("Enter " + healthData));
         }
         return userInput;
     }  
+
+Function call with parameters
+getValidRange("age", 17, 130);
+There are values between the brackets at the end of the function call, (they are empty when there are no parameters to send)
+These parameters are called actual parameters, notice each call has different actual parameters.
+The number and type of the actucal parameters muct match the formal parameters in the function definition.
+
+Function definition with parameters
+public int getValidRange(String healthData, int lower, int upper)  
+
 
 ### Function or procedure?  
