@@ -1,11 +1,21 @@
 ## about functions  
 
-A function is a sub-program that returns a _result_.
-When a function is called the result is used to evaluate an expression.
+A _function_ is a sub-program that returns a _result_.  
+The result value returned is then used to evaluate an expression, so a _function call_ appears in the code where a _value_ might appear:  
+
+    System.println("Hello");    
+    System.println("Hello".length());  // will return "5" for printing    
+    total = total + price;    
+    total = total + Math.round(price); // will return price rounded to nearest integer for adding    
+
 A _pre-defined_ function is a ready-made or built-in sub-program.
-A _user-defined_ function is custom made by a programmer, there is no suitable pre-defined function.
+A _user-defined_ function is custom made by a programmer, eg if there is no suitable pre-defined function.  
+
+> Of course the programmer is not really a user! A better name might be: _programmer-defined function_.
 
 ### pre-defined functions
+There are many pre-defined functions. They are pre-designed, pre-compiled and pre-tested. A programmer just has to use them, they are like a toolbox of gadgets that process data for you.  
+You can get an idea of how many there are by visiting the [official reference page](https://docs.oracle.com/javase/8/docs/api/index.html) for java libraries.
 
 **pre-defined functions for numbers**  
 
@@ -76,3 +86,5 @@ Math.abs produces the absolute value of a number, forces to positive, uses Math 
         }
         return userInput;
     }  
+
+### Function or procedure?  
