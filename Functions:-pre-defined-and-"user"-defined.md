@@ -124,14 +124,16 @@ Example of a function using parameters: A sports club member must enter their ag
         return userInput;
     }  
 
-Function call with parameters
-getValidRange("age", 17, 130);
+**Function call with parameters**
+`getValidRange("age", 17, 130);`
 There are values between the brackets at the end of the function call, (they are empty when there are no parameters to send)
 These parameters are called actual parameters, notice each call has different actual parameters.
 The number and type of the actucal parameters muct match the formal parameters in the function definition.
 
-Function definition with parameters
-public int getValidRange(String healthData, int lower, int upper)  
-
+**Function definition with parameters**
+`public int getValidRange(String healthData, int lower, int upper)`  
+The parameters which follow the function name in the definition are known as the formal parameters. The formal parameters have a name and a type.
+The formal parameters are really local variables belonging to the function. When the function is called the data from the actual parameters are copied (passed) to the formal parameters.  
+These formal parameters / local variables are used in the body of the function to calculate the result which is then returned.  
 
 ### Function or procedure?  
