@@ -42,6 +42,9 @@ As the title says the value of the actual parameter is passed to the formal para
 
 The data flow here is called data-flow: IN since the 100 was passed in to the addExtra method. Data-flow: IN is used when no change to the original is required. 
 
+Analogy:
+On cloud-based services such as Google Apps and Office 365 users can share documents with others. Usually a user will send a link to their document. If the shared link is view only then others users must make a copy of the document before editing. Any changes affect only the copy and not the original. This is similar to how pass by value operates.  
+
 ### Pass by reference  
 
     public void calculateB() {
@@ -59,3 +62,21 @@ The data flow here is called data-flow: IN since the 100 was passed in to the ad
         }
     }  
 
+Pass by reference is a more complex concept.  
+
+**Example**    
+
+When the calculateB method calls the addExtraB method the score array (actual parameter) is passed and corresponds with the dataList variable (formal parameter).
+However dataList does not now contain {100, 200}, it contains a reference to scores. Within the rest of the addExtraB method every time dataList is used this will be substituted by scores.
+The consequence is that when an array element in dataList is updated then in fact the change takes place in scores. When the calculateB method goes to display the final value this will include the changes made by the addExtraB method.
+
+**Analogy:**  
+Following the example above for sharing a document on a cloud-based service suppose the first user sent a link which had editing permission. When another user uses the link to open the document it is the very same original document owned by the first user. When a sharing user edits this document the original version is changed. The link has passed a reference which means changes refer back to the original rather than a copy. This is similar to how pass by reference works.  
+
+### Data-flow and pass by reference  
+
+When parameters passed by reference affect the original variables then the data-flow is said to be OUT since new or updated data comes OUT of the called sub-program and goes back to the calling module. Only variables can be actual parameters when using pass by reference.  
+
+### Java and parameter passing  
+
+In some languages a programmer can choose whether to use pass by value or pass by reference. Java passes basic data types like int, float and char as pass by value only. Structured types like arrays and objects behave as passed by reference, (there is a technical difference).  
