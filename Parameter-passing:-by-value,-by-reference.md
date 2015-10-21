@@ -1,7 +1,7 @@
 ## about parameter passing: by value, by reference  
 
 ### Data flow, modular code and parameters  
-Programs are often organised as groups of _sub-programs_, this is called modular programming.
+Programs are often organised as a group of _sub-programs_, this is called _modular programming_.
 Each sub-program is likely to have _local_ variables with scope limited to the sub-program.
 Sometimes one sub-program needs to access data stored in a local variable in _another_ sub-program.  
 
@@ -13,13 +13,13 @@ _Data flow_ refers to ways in which a programmer can organise _data transfer_ fr
 Passing data using _parameters_ is another data-flow technique. A parameter is a data item sent to a sub-program and used by the sub-program as part of its operation. Parameters may be used by functions and other sub-programs such as procedures which do not return results.  
 
 **Parameters: Basic idea**  
-The programmer organises a list of data to be transferred when one sub-program calls another. The line of code which calls another sub-program "sends" the data and the called sub-program "receives" the data.  
+The programmer organises a list of data to be transferred when one sub-program calls another. The line of code which calls another sub-program "sends" the data. The called sub-program "receives" the data.  
 
 **Setting up the parameters for data-flow**  
 * When a sub-program is _defined_ the programmer adds a list of variables which will store the "incoming" data when the sub-program is called. These variables are known as the _formal parameters_.  
-* In the code which _calls_ sub-program the programmer adds a list of data items to be "sent". These items are known as the _actual parameters_.  
+* In the code which _calls_ sub-program the programmer adds a list of data items to be "sent". These items are known as the _actual parameters_. Actual parameters can be values, variables or an expression which evaluates to a value.  
 
-There must be the _same number_ of actual and formal parameters, each parameter pair must be a _matching type_ and the _order_ in which the parameters appear must match. The _names_ used do not need to match.
+The _number_ of actual and formal parameters must be the same , each parameter pair must be a _matching type_ and the _order_ in which the parameters appear must match. The _names_ used do not need to match.
 When the sub-program is called the compiler _matches up_ each actual parameter with a partner formal parameter in the order they appear in the list. This allows data to be flowed between the sub-program blocks.  
 
 > There are two important variations on parameter passing: _pass-by-value_ and _pass-by-reference_.  
