@@ -126,14 +126,21 @@ Example of a function using parameters: A sports club member must enter their ag
 
 **Function call with parameters**
 `getValidRange("age", 17, 130);`
-There are values between the brackets at the end of the function call, (they are empty when there are no parameters to send)
-These parameters are called actual parameters, notice each call has different actual parameters.
-The number and type of the actucal parameters muct match the formal parameters in the function definition.
+There are values between the brackets at the end of the function call, (the brackets are empty when there are no parameters to send).
+These parameters are known as _actual parameters_, notice each call has _different_ actual parameters.
+The _number_ and _type_ of the actual parameters must match the formal parameters in the function definition.
 
-**Function definition with parameters**
+**Function definition with parameters**  
 `public int getValidRange(String healthData, int lower, int upper)`  
-The parameters which follow the function name in the definition are known as the formal parameters. The formal parameters have a name and a type.
-The formal parameters are really local variables belonging to the function. When the function is called the data from the actual parameters are copied (passed) to the formal parameters.  
+The parameters which follow the function name in the _definition_ are known as the _formal parameters_. The formal parameters have a _name_ and a _type_, (they are really local variables belonging to the function). When the function is called the data from the actual parameters are copied (passed) to the formal parameters.  
 These formal parameters / local variables are used in the body of the function to calculate the result which is then returned.  
 
 ### Function or procedure?  
+Functions (user-defined) and procedures are both a form of sub-program.
+Both are defined and then called.
+Both will contain some instructions.
+Only the function will have a return value.
+A procedure is simply a way of organising sets of steps into logical blocks, a function is a way of producing a result.
+A procedure call will normally appear as a line on its own.
+A function call will be part of an expression that uses a value.
+In some programming languages a procedure can use parameters passed by value to produce results similar to functions.
