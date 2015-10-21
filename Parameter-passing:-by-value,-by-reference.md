@@ -1,7 +1,7 @@
 ## about parameter passing: by value, by reference  
 
 ### Data flow, modular code and parameters  
-Programs are often organised as a group of _sub-programs_, this is called _modular programming_.
+Program code is often organised as a _group of sub-programs_, this is called _modular programming_.
 Each sub-program is likely to have _local_ variables with scope limited to the sub-program.
 Sometimes one sub-program needs to access data stored in a local variable in _another_ sub-program.  
 
@@ -13,7 +13,7 @@ _Data flow_ refers to ways in which a programmer can organise _data transfer_ fr
 Passing data using _parameters_ is another data-flow technique. A parameter is a data item sent to a sub-program and used by the sub-program as part of its operation. Parameters may be used by functions and other sub-programs such as procedures which do not return results.  
 
 **Parameters: Basic idea**  
-The programmer organises a list of data to be transferred when one sub-program calls another. The line of code which calls another sub-program "sends" the data. The called sub-program "receives" the data.  
+The programmer organises a list of data items to be transferred when one sub-program calls another. The line of code which calls another sub-program "sends" the data items. The called sub-program "receives" the data items.  
 
 **Setting up the parameters for data-flow**  
 * When a sub-program is _defined_ the programmer adds a list of variables which will store the "incoming" data when the sub-program is called. These variables are known as the _formal parameters_.  
