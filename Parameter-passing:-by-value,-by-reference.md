@@ -1,7 +1,7 @@
 ## about parameter passing: by value, by reference  
 
-### Data flow and modular code  
-Programs are often organised as groups of _sub-programs_.
+### Data flow, modular code and parameters  
+Programs are often organised as groups of _sub-programs_, this is called modular programming.
 Each sub-program is likely to have _local_ variables with scope limited to the sub-program.
 Sometimes one sub-program needs to access data stored in a local variable in _another_ sub-program.  
 
