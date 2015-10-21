@@ -1,9 +1,9 @@
 ## about parameter passing: by value, by reference  
 
 ### Data flow and modular code  
-Programs are often organised as groups of sub-programs.
-Each sub-program is likely to have local variables but their scope is limited to the sub-program.
-Sometimes one sub-program needs to access data stored in a local variable in another sub-program.
+Programs are often organised as groups of _sub-programs_.
+Each sub-program is likely to have _local_ variables but their scope is limited to the sub-program.
+Sometimes one sub-program needs to access data stored in a local variable in _another_ sub-program.
 Data flow refers to ways in which a programmer can transfer data from one sub-program to another.
 
 A function is able to return a value to the sub-program which called it, this is one way to flow data between two sub-programs.
