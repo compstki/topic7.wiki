@@ -18,6 +18,7 @@ The programmer organises a list of data to be transferred when one sub-program c
 **Setting up the parameters for data-flow**  
 When a sub-program is _defined_ the programmer adds a list of variables which will store the "incoming" data when the sub-program is called. These variables are known as the _formal parameters_.
 In the code which _calls_ sub-program the programmer adds a list of data items to be "sent". These items are known as the _actual parameters_.  
+
 There must be the _same number_ of actual and formal parameters, each parameter pair must be a _matching type_ and the _order_ in which the parameters appear must match. The _names_ used do not need to match.
 When the sub-program is called the compiler _matches up_ each actual parameter with a partner formal parameter in the order they appear in the list. This allows data to be flowed between the sub-program blocks.  
 
