@@ -3,12 +3,14 @@
 ### Data flow and modular code  
 Programs are often organised as groups of _sub-programs_.
 Each sub-program is likely to have _local_ variables with scope limited to the sub-program.
-Sometimes one sub-program needs to access data stored in a local variable in _another_ sub-program.
-_Data flow_ refers to ways in which a programmer can organise _data transfer_ from one sub-program to another.
+Sometimes one sub-program needs to access data stored in a local variable in _another_ sub-program.  
 
-A _function_ is able to return a value to the sub-program which called it, this is one techniue to flow data between two sub-programs.
+**Data flow**  
+_Data flow_ refers to ways in which a programmer can organise _data transfer_ from one sub-program to another. (Not every sub-program requires data-flow or parameter passing).  
 
-Passing data using _parameters_ is another data-flow technique. It can be used by functions and other sub-programs such as procedures which do not return results.  
+> A _function_ is able to return a value to the sub-program which called it, this is one technique to flow data between two sub-programs.  
+
+Passing data using _parameters_ is another data-flow technique. A parameter is a data item sent to a sub-program and used by the sub-program as part of its operation. Parameters may be used by functions and other sub-programs such as procedures which do not return results.  
 
 **Parameters: Basic idea**  
 The programmer organises a list of data to be transferred when one sub-program calls another. The line of code which calls another sub-program "sends" the data and the called sub-program "receives" the data.  
