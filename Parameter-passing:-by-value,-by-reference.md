@@ -28,17 +28,19 @@ When the sub-program is called the compiler _matches up_ each actual parameter w
 
     public void calculate() {
         int score = 100;
-        addExtra(score);               // score is the actual parameter
-        System.out.println("Score A " + score);
+        addExtra(score);                    // score is the actual parameter
+        System.out.println("Score is " + score);
     }
 
-    public void addExtra(int dataItem) {  // dataItem is the formal parameter
+    public void addExtra(int dataItem) {    // dataItem is the formal parameter
         int bonus = 50;
-        dataItem = dataItem + bonus;
+        dataItem = dataItem + bonus;        // dataItem is used as a local variable
         System.out.println("Final value " + dataItem);
     }
 
-As the title says the value of the actual parameter is passed to the formal parameter. The value 100 is passed to addExtra and stored in the local variable dataItem  
+As the title says the value of the actual parameter is passed to the formal parameter. A _copy_ of the value 100 is passed to `addExtra` and stored in the local variable `dataItem`. dataItem is updated inside the addExtra method to become 150 which is then displayed. When the calculate method resumes and execute the line to print the score variable, the value displayed will be 100. score has not been updated, rather a copy of its value was updated in another local variable in another method.
+
+The data flow here is called data-flow: IN since the 100 was passed in to the addExtra method. Data-flow: IN is used when no change to the original is required. 
 
 ### Pass by reference  
 
@@ -55,4 +57,5 @@ As the title says the value of the actual parameter is passed to the formal para
         for (int i=0;i<dataList.length;i++) {
             dataList[i] = dataList[i] + bonus;
         }
-    }
+    }  
+
