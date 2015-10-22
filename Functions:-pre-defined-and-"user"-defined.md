@@ -3,10 +3,11 @@
 A _function_ is a sub-program that returns a _result_.  
 The result value returned is then used to evaluate an expression, so a _function call_ appears in the code where a _value_ might appear:  
 
-    System.println("Hello");    
-    System.println("Hello".length());  // will return "5" for printing    
-    total = total + price;    
-    total = total + Math.round(price); // will return price rounded to nearest integer for adding    
+    System.println("Hello");           // print a text value (literal)
+    System.println("Hello".length());  // function returns "5" for printing    
+
+    total = total + price;             // assign a calculation using variables 
+    total = total + Math.round(price); // function returns rounded price for adding    
 
 A _pre-defined_ function is a ready-made or built-in sub-program.
 A _user-defined_ function is custom made by a programmer, eg if there is no suitable pre-defined function.  
@@ -135,12 +136,30 @@ The _number_ and _type_ of the actual parameters must match the formal parameter
 The parameters which follow the function name in the _definition_ are known as the _formal parameters_. The formal parameters have a _name_ and a _type_, (they are really local variables belonging to the function). When the function is called the data from the actual parameters are copied (passed) to the formal parameters.  
 These formal parameters / local variables are used in the body of the function to calculate the result which is then returned.  
 
+### java "getter" functions
+
+    public class ATHLETE {
+      private int score = 0;
+      public int getScore() {
+        return score;
+      }
+    }  
+
+    public class SPORTSCLUB {
+      private ATHLETE member = new ATHLETE();
+      public void clubDetails() {
+        System.out.println(member.getScore());
+      }
+    }
+
+A very common use for functions in java is "getter" functions. These simple sub-programs are used to "serve" data from one object to another.
+
 ### Function or procedure?  
-Functions (user-defined) and procedures are both a form of sub-program.
-Both are defined and then called.
-Both will contain some instructions.
-Only the function will have a return value.
-A procedure is simply a way of organising sets of steps into logical blocks, a function is a way of producing a result.
-A procedure call will normally appear as a line on its own.
-A function call will be part of an expression that uses a value.
-In some programming languages a procedure can use parameters passed by value to produce results similar to functions.
+* Functions (user-defined) and procedures are both a form of sub-program.
+* Both are defined and then called.
+* Both will contain some instructions.
+* Only the function will have a return value.
+* A procedure is simply a way of organising sets of steps into logical blocks, a function is a way of producing a result.
+* A procedure call will normally appear as a line on its own.
+* A function call will be part of an expression that uses a value.
+* In some programming languages a procedure can use parameters passed by value to produce results similar to functions.
