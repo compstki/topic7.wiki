@@ -136,24 +136,6 @@ The _number_ and _type_ of the actual parameters must match the formal parameter
 The parameters which follow the function name in the _definition_ are known as the _formal parameters_. The formal parameters have a _name_ and a _type_, (they are really local variables belonging to the function). When the function is called the data from the actual parameters are copied (passed) to the formal parameters.  
 These formal parameters / local variables are used in the body of the function to calculate the result which is then returned.  
 
-### java "getter" functions
-
-    public class ATHLETE {
-      private int score = 0;
-      public int getScore() {
-        return score;
-      }
-    }  
-
-    public class SPORTSCLUB {
-      private ATHLETE member = new ATHLETE();
-      public void clubDetails() {
-        System.out.println(member.getScore());
-      }
-    }
-
-A very common use for functions in java is "getter" functions. These simple sub-programs are used to "serve" data from one object to another.
-
 ### Function or procedure?  
 * Functions (user-defined) and procedures are both a form of sub-program.
 * Both are defined and then called.
